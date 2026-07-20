@@ -10,6 +10,7 @@
   </el-row>
 </template>
  <script>
+import { bootd } from "../api/api.js";
 export default {
   data() {
     return {
@@ -21,16 +22,14 @@ export default {
   },
   methods: {
     getList() {
-      this.$axios
-        .get("/api/recommendPage/books/" + this.bookListId.id)
-        .then((res) => {
-          var data = res.data.data;
-          if (res.data.ok) {
-            this.bookList = data.map((item) => {
-              return item.book;
-            });
-          }
-        });
+      bootd(this.bookListId.id).then((res) => {
+        var data = res.data.data;
+        if (res.data.ok) {
+          this.bookList = data.map((item) => {
+            return item.book;
+          });
+        }
+      });
     },
   },
   props: ["bookListId"],

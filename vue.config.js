@@ -3,35 +3,7 @@ module.exports = {
   lintOnSave: false,
   devServer: {
     disableHostCheck: true,
-    proxy: {
-      '/api': {
-        target: 'http://api.zhuishushenqi.com',
-        ws: true,
-        changeOrigin: true,
-        pathRewrite: {
-          '^/api': ''
-        }
-      },
-      '/category': {
-        target: 'http://b.zhuishushenqi.com',
-        ws: true,
-        changeOrigin: true,
-      },
-      '/books': {
-        target: 'http://b.zhuishushenqi.com',
-        ws: true,
-        changeOrigin: true,
-      },
-      '/btoc': {
-        target: 'http://bookapi03.zhuishushenqi.com',
-        ws: true,
-        changeOrigin: true,
-      },
-      '/chapter2': {
-        target: 'http://chapter3.zhuishushenqi.com',
-        changeOrigin: true,
-        ws: true,
-      }
-    }
+    // 代理已移除 — 项目现在使用 src/data/ 下的本地 JSON 数据源
+    // 如需对接后端API，在此处重新配置 proxy
   }
 }

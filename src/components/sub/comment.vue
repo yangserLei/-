@@ -36,7 +36,7 @@ export default {
     return {
       comment: [],
       limit: 5,
-      sUrl: "http://statics.zhuishushenqi.com",
+      sUrl: "",
       loading: false,
       bRequest: true,
     };

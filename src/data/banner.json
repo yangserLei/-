@@ -1,0 +1,14 @@
+[
+  {
+    "img": "/static/banner/banner1.jpg",
+    "link": "book_demo_001"
+  },
+  {
+    "img": "/static/banner/banner2.jpg",
+    "link": "book_demo_002"
+  },
+  {
+    "img": "/static/banner/banner3.jpg",
+    "link": "book_demo_003"
+  }
+]

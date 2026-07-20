@@ -1,0 +1,53 @@
+{
+  "male": [
+    { "_id": "rank_male_01", "shortTitle": "热搜榜" },
+    { "_id": "rank_male_02", "shortTitle": "推荐榜" },
+    { "_id": "rank_male_03", "shortTitle": "收藏榜" },
+    { "_id": "rank_male_04", "shortTitle": "好评榜" },
+    { "_id": "rank_male_05", "shortTitle": "新书榜" },
+    { "_id": "rank_male_06", "shortTitle": "完结榜" }
+  ],
+  "female": [
+    { "_id": "rank_female_01", "shortTitle": "热搜榜" },
+    { "_id": "rank_female_02", "shortTitle": "推荐榜" },
+    { "_id": "rank_female_03", "shortTitle": "收藏榜" },
+    { "_id": "rank_female_04", "shortTitle": "好评榜" },
+    { "_id": "rank_female_05", "shortTitle": "新书榜" },
+    { "_id": "rank_female_06", "shortTitle": "完结榜" }
+  ],
+  "rankingBooks": {
+    "rank_male_01": [
+      { "_id": "book_demo_001", "title": "示例小说：都市风云", "author": "作家张三", "shortIntro": "一个普通都市白领，意外获得了窥探未来的能力。", "cover": "/static/covers/book_demo_001.jpg", "isSerial": true, "majorCate": "都市", "minorCate": "都市生活", "latelyFollower": 125000, "wordCount": 560000, "retentionRatio": 82.5, "cat": "都市" },
+      { "_id": "book_demo_002", "title": "古剑仙缘", "author": "墨香书生", "shortIntro": "少年持古剑，踏仙途，斩妖除魔。", "cover": "/static/covers/book_demo_002.jpg", "isSerial": false, "majorCate": "仙侠", "minorCate": "古典仙侠", "latelyFollower": 320000, "wordCount": 2300000, "retentionRatio": 91.2, "cat": "仙侠" },
+      { "_id": "book_demo_003", "title": "星际探险家", "author": "科幻大师", "shortIntro": "公元3050年，人类已经进入星际殖民时代。", "cover": "/static/covers/book_demo_003.jpg", "isSerial": true, "majorCate": "科幻", "minorCate": "星际文明", "latelyFollower": 98000, "wordCount": 890000, "retentionRatio": 78.8, "cat": "科幻" },
+      { "_id": "book_demo_004", "title": "重生之商业帝国", "author": "商道高手", "shortIntro": "重生回到大学时代，开始打造属于自己的商业帝国。", "cover": "/static/covers/book_demo_004.jpg", "isSerial": false, "majorCate": "都市", "minorCate": "商战职场", "latelyFollower": 256000, "wordCount": 1800000, "retentionRatio": 88.5, "cat": "都市" },
+      { "_id": "book_demo_005", "title": "诡秘之主", "author": "悬疑名家", "shortIntro": "一封神秘的来信，一个尘封已久的秘密。", "cover": "/static/covers/book_demo_005.jpg", "isSerial": false, "majorCate": "悬疑", "minorCate": "灵异神怪", "latelyFollower": 580000, "wordCount": 3200000, "retentionRatio": 94.3, "cat": "悬疑" }
+    ],
+    "rank_male_02": [
+      { "_id": "book_demo_005", "title": "诡秘之主", "author": "悬疑名家", "shortIntro": "一封神秘的来信，一个尘封已久的秘密。", "cover": "/static/covers/book_demo_005.jpg", "isSerial": false, "majorCate": "悬疑", "minorCate": "灵异神怪", "latelyFollower": 580000, "wordCount": 3200000, "retentionRatio": 94.3, "cat": "悬疑" },
+      { "_id": "book_demo_002", "title": "古剑仙缘", "author": "墨香书生", "shortIntro": "少年持古剑，踏仙途，斩妖除魔。", "cover": "/static/covers/book_demo_002.jpg", "isSerial": false, "majorCate": "仙侠", "minorCate": "古典仙侠", "latelyFollower": 320000, "wordCount": 2300000, "retentionRatio": 91.2, "cat": "仙侠" }
+    ],
+    "rank_male_03": [
+      { "_id": "book_demo_002", "title": "古剑仙缘", "author": "墨香书生", "shortIntro": "少年持古剑，踏仙途，斩妖除魔。", "cover": "/static/covers/book_demo_002.jpg", "isSerial": false, "majorCate": "仙侠", "minorCate": "古典仙侠", "latelyFollower": 320000, "wordCount": 2300000, "retentionRatio": 91.2, "cat": "仙侠" },
+      { "_id": "book_demo_005", "title": "诡秘之主", "author": "悬疑名家", "shortIntro": "一封神秘的来信，一个尘封已久的秘密。", "cover": "/static/covers/book_demo_005.jpg", "isSerial": false, "majorCate": "悬疑", "minorCate": "灵异神怪", "latelyFollower": 580000, "wordCount": 3200000, "retentionRatio": 94.3, "cat": "悬疑" }
+    ],
+    "rank_male_04": [
+      { "_id": "book_demo_005", "title": "诡秘之主", "author": "悬疑名家", "shortIntro": "一封神秘的来信，一个尘封已久的秘密。", "cover": "/static/covers/book_demo_005.jpg", "isSerial": false, "majorCate": "悬疑", "minorCate": "灵异神怪", "latelyFollower": 580000, "wordCount": 3200000, "retentionRatio": 94.3, "cat": "悬疑" }
+    ],
+    "rank_male_05": [
+      { "_id": "book_demo_003", "title": "星际探险家", "author": "科幻大师", "shortIntro": "公元3050年，人类已经进入星际殖民时代。", "cover": "/static/covers/book_demo_003.jpg", "isSerial": true, "majorCate": "科幻", "minorCate": "星际文明", "latelyFollower": 98000, "wordCount": 890000, "retentionRatio": 78.8, "cat": "科幻" },
+      { "_id": "book_demo_001", "title": "示例小说：都市风云", "author": "作家张三", "shortIntro": "一个普通都市白领，意外获得了窥探未来的能力。", "cover": "/static/covers/book_demo_001.jpg", "isSerial": true, "majorCate": "都市", "minorCate": "都市生活", "latelyFollower": 125000, "wordCount": 560000, "retentionRatio": 82.5, "cat": "都市" }
+    ],
+    "rank_male_06": [
+      { "_id": "book_demo_002", "title": "古剑仙缘", "author": "墨香书生", "shortIntro": "少年持古剑，踏仙途，斩妖除魔。", "cover": "/static/covers/book_demo_002.jpg", "isSerial": false, "majorCate": "仙侠", "minorCate": "古典仙侠", "latelyFollower": 320000, "wordCount": 2300000, "retentionRatio": 91.2, "cat": "仙侠" },
+      { "_id": "book_demo_004", "title": "重生之商业帝国", "author": "商道高手", "shortIntro": "重生回到大学时代，开始打造属于自己的商业帝国。", "cover": "/static/covers/book_demo_004.jpg", "isSerial": false, "majorCate": "都市", "minorCate": "商战职场", "latelyFollower": 256000, "wordCount": 1800000, "retentionRatio": 88.5, "cat": "都市" },
+      { "_id": "book_demo_005", "title": "诡秘之主", "author": "悬疑名家", "shortIntro": "一封神秘的来信，一个尘封已久的秘密。", "cover": "/static/covers/book_demo_005.jpg", "isSerial": false, "majorCate": "悬疑", "minorCate": "灵异神怪", "latelyFollower": 580000, "wordCount": 3200000, "retentionRatio": 94.3, "cat": "悬疑" }
+    ],
+    "rank_female_01": [
+      { "_id": "book_demo_001", "title": "示例小说：都市风云", "author": "作家张三", "shortIntro": "一个普通都市白领，意外获得了窥探未来的能力。", "cover": "/static/covers/book_demo_001.jpg", "isSerial": true, "majorCate": "都市", "minorCate": "都市生活", "latelyFollower": 125000, "wordCount": 560000, "retentionRatio": 82.5, "cat": "都市" }
+    ],
+    "rank_female_02": [
+      { "_id": "book_demo_002", "title": "古剑仙缘", "author": "墨香书生", "shortIntro": "少年持古剑，踏仙途，斩妖除魔。", "cover": "/static/covers/book_demo_002.jpg", "isSerial": false, "majorCate": "仙侠", "minorCate": "古典仙侠", "latelyFollower": 320000, "wordCount": 2300000, "retentionRatio": 91.2, "cat": "仙侠" }
+    ]
+  }
+}

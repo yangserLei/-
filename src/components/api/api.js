@@ -1,90 +1,121 @@
-// 获取章节内容(根据章节获取内容)
-import axios from "axios";
-// export function chapterContent (link) {
-//   return axios.get(`/content/chapter/${link}`)
-// }
-// 书籍信息
+/**
+ * API 服务层
+ *
+ * 所有数据请求通过本模块统一管理。
+ * 数据源来自 src/data/ 目录下的本地 JSON 文件，不再依赖外部追书神器 API。
+ *
+ * 要更新数据：
+ * 1. 编辑 src/data/ 目录下对应的 JSON 文件
+ * 2. 将封面图片放入 public/static/covers/
+ * 3. 将轮播图放入 public/static/banner/
+ *
+ * 如果后续需要切换回远程 API，只需将下面的 import 改为 axios 请求即可，
+ * 函数签名和返回格式保持一致。
+ */
+
+import {
+  getBanner as fetchBanner,
+  getBookDetail,
+  getBookRecommend,
+  getRecommendBooks,
+  getRecommendBookList,
+  getCategoryStats,
+  getCategoryList,
+  getBooksByCategory,
+  getRanking,
+  getRankingBooks,
+  getBookSummary,
+  getChapterList,
+  getChapterContent,
+  searchBook,
+  getAtocList,
+  getBookComments,
+  getRecommendPageBooks,
+} from '../../data/index.js'
+
+// ==================== 与原 API 接口一一对应的函数 ====================
+
+/** 获取书籍概要信息（目录页使用） */
 export function book(id) {
-  return axios.get(`/btoc?view=summary&book=${id}`);
-}
-// 获取目录列表
-export function bookCatalogue(id) {
-  return axios.get(`/btoc/${id}?view=chapters&channel=mweb`);
-}
-// 获取章节内容
-export function bookContent(link) {
-  return axios.get(`/chapter2/${link}`);
-}
-// 首页书籍
-export function bootd(id) {
-  return axios.get(`/api/recommendPage/books/${id}`);
-}
-// 获取首页更多书籍
-export function bookList(id, st = 1, size = 10) {
-  return axios.post(`/api/recommendPage/node/books/all/${id}`, {
-    ajax: "ajax",
-    st: st,
-    size: size,
-  });
-}
-// 书籍信息
-export function books(id) {
-  return axios.get(`/api/book/${id}`);
-}
-// 同类推荐
-export function bookRecommend(id) {
-  return axios.get(`/api/book/${id}/recommend`);
-}
-// 分类
-export function bookCly() {
-  return axios.get(`/api/cats/lv2/statistics`);
-}
-// 获取分类详情
-export function bookClyInfo(gender, type, major, minor, start, limit) {
-  return axios.get(
-    `/api/book/by-categories?gender=${gender}&type=${type}&major=${major}&minor=${minor}&start=${start}&limit=${limit}`
-  );
-}
-// 获取分类（带子类）
-export function bookClyList() {
-  return axios.get(`/api/cats/lv2`);
-}
-// 获取排行榜
-export function bookRank() {
-  return axios.get(`/api/ranking/gender`);
-}
-// 获取排行榜分类书籍
-export function bookRanks(id) {
-  return axios.get(`/api/ranking/${id}`);
-}
-// 搜索
-export function bookSearch(key) {
-  return axios.get(`/books/auto-suggest?query=${key}`);
-}
-// 换源
-export function bookHy(id) {
-  return axios.get(`/api/atoc/?view=summary&book=${id}`);
-}
-// 轮播
-export function getBanner() {
-  return axios.get(
-    `/api/recommendPage/node/spread/575f74f27a4a60dc78a435a3?pl=ios`
-  );
+  return getBookSummary(id)
 }
 
-// 书籍列表
-export function getBookList(data) {
-  return axios({
-    method: 'get',
-    url: "/category/booklist",
-    params: data,
-  });
+/** 获取章节目录列表 */
+export function bookCatalogue(id) {
+  return getChapterList(id)
 }
-// 评论
+
+/** 获取章节正文内容 */
+export function bookContent(link) {
+  return getChapterContent(link)
+}
+
+/** 获取首页推荐分类下的书籍（旧接口，sort.vue使用） */
+export function bootd(id) {
+  return getRecommendPageBooks(id)
+}
+
+/** 获取首页推荐分类的分页书籍列表 */
+export function bookList(id, st = 1, size = 10) {
+  return getRecommendBookList(id, st, size)
+}
+
+/** 获取书籍详情 */
+export function books(id) {
+  return getBookDetail(id)
+}
+
+/** 获取同类书籍推荐 */
+export function bookRecommend(id) {
+  return getBookRecommend(id)
+}
+
+/** 获取分类统计信息 */
+export function bookCly() {
+  return getCategoryStats()
+}
+
+/** 根据分类筛选书籍 */
+export function bookClyInfo(gender, type, major, minor, start, limit) {
+  return getBooksByCategory(gender, type, major, minor, start, limit)
+}
+
+/** 获取分类列表（带子分类） */
+export function bookClyList() {
+  return getCategoryList()
+}
+
+/** 获取排行榜列表 */
+export function bookRank() {
+  return getRanking()
+}
+
+/** 获取某个排行榜中的书籍 */
+export function bookRanks(id) {
+  return getRankingBooks(id)
+}
+
+/** 搜索书籍 */
+export function bookSearch(key) {
+  return searchBook(key)
+}
+
+/** 获取换源列表 */
+export function bookHy(id) {
+  return getAtocList(id)
+}
+
+/** 获取轮播图 */
+export function getBanner() {
+  return fetchBanner()
+}
+
+/** 获取书籍列表（首页推荐分类） */
+export function getBookList(data) {
+  return getRecommendBooks(data.node)
+}
+
+/** 获取书籍评论 */
 export function bookComment(data) {
-  return axios({
-    method: 'get',
-    url: "/api/post/review/best-by-book",
-    params: data,
-  });
+  return getBookComments(data.book, data.limit)
 }

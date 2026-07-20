@@ -1,0 +1,67 @@
+{
+  "source_book_demo_001": {
+    "_id": "source_book_demo_001",
+    "chapters": [
+      { "title": "第1章 意外的开始", "link": "chapter_book_demo_001_1", "order": 1 },
+      { "title": "第2章 发现能力", "link": "chapter_book_demo_001_2", "order": 2 },
+      { "title": "第3章 初次尝试", "link": "chapter_book_demo_001_3", "order": 3 },
+      { "title": "第4章 小试牛刀", "link": "chapter_book_demo_001_4", "order": 4 },
+      { "title": "第5章 商场如战场", "link": "chapter_book_demo_001_5", "order": 5 },
+      { "title": "第6章 危机来临", "link": "chapter_book_demo_001_6", "order": 6 },
+      { "title": "第7章 转危为安", "link": "chapter_book_demo_001_7", "order": 7 },
+      { "title": "第8章 新的机遇", "link": "chapter_book_demo_001_8", "order": 8 },
+      { "title": "第9章 竞争对手", "link": "chapter_book_demo_001_9", "order": 9 },
+      { "title": "第10章 合作共赢", "link": "chapter_book_demo_001_10", "order": 10 }
+    ]
+  },
+  "source_book_demo_002": {
+    "_id": "source_book_demo_002",
+    "chapters": [
+      { "title": "第一章 少年持剑", "link": "chapter_book_demo_002_1", "order": 1 },
+      { "title": "第二章 踏上修仙路", "link": "chapter_book_demo_002_2", "order": 2 },
+      { "title": "第三章 初入宗门", "link": "chapter_book_demo_002_3", "order": 3 },
+      { "title": "第四章 练气筑基", "link": "chapter_book_demo_002_4", "order": 4 },
+      { "title": "第五章 秘境探险", "link": "chapter_book_demo_002_5", "order": 5 },
+      { "title": "第六章 获得传承", "link": "chapter_book_demo_002_6", "order": 6 },
+      { "title": "第七章 金丹大成", "link": "chapter_book_demo_002_7", "order": 7 },
+      { "title": "第八章 初露锋芒", "link": "chapter_book_demo_002_8", "order": 8 },
+      { "title": "第九章 宗门大比", "link": "chapter_book_demo_002_9", "order": 9 },
+      { "title": "第十章 名声初显", "link": "chapter_book_demo_002_10", "order": 10 }
+    ]
+  },
+  "source_book_demo_003": {
+    "_id": "source_book_demo_003",
+    "chapters": [
+      { "title": "第1章 星际时代", "link": "chapter_book_demo_003_1", "order": 1 },
+      { "title": "第2章 探险任务", "link": "chapter_book_demo_003_2", "order": 2 },
+      { "title": "第3章 异常信号", "link": "chapter_book_demo_003_3", "order": 3 },
+      { "title": "第4章 深入未知", "link": "chapter_book_demo_003_4", "order": 4 },
+      { "title": "第5章 远古遗迹", "link": "chapter_book_demo_003_5", "order": 5 },
+      { "title": "第6章 惊天秘密", "link": "chapter_book_demo_003_6", "order": 6 },
+      { "title": "第7章 危机四伏", "link": "chapter_book_demo_003_7", "order": 7 },
+      { "title": "第8章 绝处逢生", "link": "chapter_book_demo_003_8", "order": 8 },
+      { "title": "第9章 星门开启", "link": "chapter_book_demo_003_9", "order": 9 },
+      { "title": "第10章 新的宇宙", "link": "chapter_book_demo_003_10", "order": 10 }
+    ]
+  },
+  "source_book_demo_004": {
+    "_id": "source_book_demo_004",
+    "chapters": [
+      { "title": "第一章 回到过去", "link": "chapter_book_demo_004_1", "order": 1 },
+      { "title": "第二章 大学时代", "link": "chapter_book_demo_004_2", "order": 2 },
+      { "title": "第三章 第一次创业", "link": "chapter_book_demo_004_3", "order": 3 },
+      { "title": "第四章 互联网风口", "link": "chapter_book_demo_004_4", "order": 4 },
+      { "title": "第五章 商业布局", "link": "chapter_book_demo_004_5", "order": 5 }
+    ]
+  },
+  "source_book_demo_005": {
+    "_id": "source_book_demo_005",
+    "chapters": [
+      { "title": "第一章 神秘来信", "link": "chapter_book_demo_005_1", "order": 1 },
+      { "title": "第二章 调查开始", "link": "chapter_book_demo_005_2", "order": 2 },
+      { "title": "第三章 尘封往事", "link": "chapter_book_demo_005_3", "order": 3 },
+      { "title": "第四章 诡异事件", "link": "chapter_book_demo_005_4", "order": 4 },
+      { "title": "第五章 真相浮现", "link": "chapter_book_demo_005_5", "order": 5 }
+    ]
+  }
+}

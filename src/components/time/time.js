@@ -25,7 +25,9 @@ export function formatDate (date, fmt) {
 function padLeftZero (str) {
   return ('00' + str).substr(str.length)
 }
-// 处理图片
-export const coverImg='http://statics.zhuishushenqi.com'
+// 处理图片（本地数据源使用相对路径，无需前缀）
+// 如果图片放在 public/static/ 目录下，保持 coverImg 为空字符串即可
+// 如需使用CDN，将 coverImg 设置为 CDN 地址，例如 'https://cdn.example.com'
+export const coverImg = ''
 // 页面类型
 export const BOOK_PAGE = 'BOOK'

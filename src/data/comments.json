@@ -1,0 +1,110 @@
+{
+  "book_demo_001": [
+    {
+      "_id": "comment_001_001",
+      "author": { "nickname": "读者小王", "avatar": "/static/avatars/default.png" },
+      "title": "太好看了！",
+      "content": "这本书真的是一口气看完，完全停不下来。主角的能力设定很有新意，剧情也紧凑，强烈推荐！",
+      "updated": "2024-06-15T14:30:00Z"
+    },
+    {
+      "_id": "comment_001_002",
+      "author": { "nickname": "书虫一枚", "avatar": "/static/avatars/default.png" },
+      "title": "都市小说中的精品",
+      "content": "在众多都市小说中，这本书的设定独树一帜。不做作，不浮夸，情节合理，值得一读。",
+      "updated": "2024-06-14T09:15:00Z"
+    },
+    {
+      "_id": "comment_001_003",
+      "author": { "nickname": "爱看书的阿强", "avatar": "/static/avatars/default.png" },
+      "title": "期待后续发展",
+      "content": "作者加油！每天等更新等到花儿都谢了，希望能多更几章。",
+      "updated": "2024-06-13T21:45:00Z"
+    },
+    {
+      "_id": "comment_001_004",
+      "author": { "nickname": "夜读人", "avatar": "/static/avatars/default.png" },
+      "title": "熬夜看完的",
+      "content": "昨天晚上开始看，一不小心看到凌晨三点。今天上班差点迟到，但值了！",
+      "updated": "2024-06-12T03:00:00Z"
+    },
+    {
+      "_id": "comment_001_005",
+      "author": { "nickname": "文艺青年", "avatar": "/static/avatars/default.png" },
+      "title": "文笔细腻，值得细细品味",
+      "content": "作者的文笔在网文中算上乘，人物的心理描写很到位，不是那种一味追求爽感的套路文。",
+      "updated": "2024-06-11T17:20:00Z"
+    }
+  ],
+  "book_demo_002": [
+    {
+      "_id": "comment_002_001",
+      "author": { "nickname": "仙侠迷", "avatar": "/static/avatars/default.png" },
+      "title": "近年来最好看的仙侠小说",
+      "content": "古典仙侠的味道很浓，不是那种披着仙侠外衣的言情文。打斗场面写得很精彩，境界体系清晰。",
+      "updated": "2024-03-25T11:00:00Z"
+    },
+    {
+      "_id": "comment_002_002",
+      "author": { "nickname": "剑来", "avatar": "/static/avatars/default.png" },
+      "title": "完结撒花！",
+      "content": "追了两年终于完结了，结局很满意，没有烂尾。林羽的成长历程令人感动。",
+      "updated": "2024-03-22T08:30:00Z"
+    },
+    {
+      "_id": "comment_002_003",
+      "author": { "nickname": "读书笔记", "avatar": "/static/avatars/default.png" },
+      "title": "一部好作品",
+      "content": "从青阳镇到九天仙界，林羽的每一步都走得扎实。作者没有给主角开无脑外挂，值得尊敬。",
+      "updated": "2024-03-21T16:00:00Z"
+    }
+  ],
+  "book_demo_003": [
+    {
+      "_id": "comment_003_001",
+      "author": { "nickname": "科幻控", "avatar": "/static/avatars/default.png" },
+      "title": "硬核科幻！",
+      "content": "终于找到一本真正有科学素养的科幻小说了！曲速引擎、量子通讯这些设定都很合理。",
+      "updated": "2024-06-18T10:00:00Z"
+    },
+    {
+      "_id": "comment_003_002",
+      "author": { "nickname": "星海旅人", "avatar": "/static/avatars/default.png" },
+      "title": "宇宙的宏大感写出来了",
+      "content": "读这本书的时候真的能感受到宇宙的浩瀚和人类的渺小。期待星际探险的更多展开。",
+      "updated": "2024-06-17T22:00:00Z"
+    }
+  ],
+  "book_demo_004": [
+    {
+      "_id": "comment_004_001",
+      "author": { "nickname": "商业观察", "avatar": "/static/avatars/default.png" },
+      "title": "商战描写很真实",
+      "content": "作者对商业运作显然有深入了解，里面的商业模式和竞争策略都很专业，不是凭空编造的。",
+      "updated": "2024-05-05T14:00:00Z"
+    }
+  ],
+  "book_demo_005": [
+    {
+      "_id": "comment_005_001",
+      "author": { "nickname": "悬疑爱好者", "avatar": "/static/avatars/default.png" },
+      "title": "真正的悬疑大作",
+      "content": "层层递进，环环相扣，每一个细节都在为最后的真相做铺垫。看完之后回味无穷。",
+      "updated": "2024-04-12T09:00:00Z"
+    },
+    {
+      "_id": "comment_005_002",
+      "author": { "nickname": "深夜读者", "avatar": "/static/avatars/default.png" },
+      "title": "看得我头皮发麻",
+      "content": "有些情节真的看得我汗毛竖起来，但就是忍不住想继续看下去。好作品就是有这种魔力。",
+      "updated": "2024-04-11T23:30:00Z"
+    },
+    {
+      "_id": "comment_005_003",
+      "author": { "nickname": "推理迷", "avatar": "/static/avatars/default.png" },
+      "title": "逻辑严密，推理精彩",
+      "content": "作为推理小说的资深读者，我认为这本书的推理部分非常严谨，线索设置合理，结局出人意料又合情合理。",
+      "updated": "2024-04-11T15:00:00Z"
+    }
+  ]
+}
